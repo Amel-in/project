@@ -1,0 +1,78 @@
+
+.cyber-hero-wrapper {
+  max-width: 1200px;
+  margin: 1.5rem auto 2rem;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cyber-hero-img {
+  flex: 0 0 40%;         
+  max-width: 450px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.cyber-hero-text {
+  flex: 1;
+}
+
+.cyber-hero-text h3 {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.cyber-hero-text p {
+  margin-bottom: 0;
+  font-size: 1.05rem;
+}
+
+.cyber-main-desc {
+  max-width: 1200px;
+  margin: 2rem auto 1rem;
+  padding: 0 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.cyber-offerings-title {
+  max-width: 1200px;
+  margin: 2rem auto 1rem;
+  padding: 0 1.5rem;
+}
+
+.cyber-offerings-row {
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  padding: 0 1.5rem;
+}
+
+.cyber-offerings-row .card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.cyber-offerings-row .card-img-top {
+  height: 170px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 230px;
+  }
+
+  .cyber-hero-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cyber-hero-img {
+    width: 100%;
+    max-width: 100%;
+  }
+}

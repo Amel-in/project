@@ -1,0 +1,26 @@
+
+
+.carousel-item img {
+  height: 380px;               
+  object-fit: cover;          
+}
+
+.home-carousel {
+  margin-top: 30px;   
+}
+
+.row.row-cols-md-5 {
+  margin-top: 1.5rem;
+  padding: 0 1.5rem;
+}
+
+.row.row-cols-md-5 .card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.row.row-cols-md-5 .card-img-top {
+  height: 150px;
+  object-fit: cover;
+}

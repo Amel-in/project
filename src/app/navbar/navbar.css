@@ -1,0 +1,25 @@
+.my-navbar {
+  position: fixed;             
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;               
+  background-color: #85aabd;  
+  padding: 0.5rem 1rem;
+}
+
+.my-navbar .navbar-brand img {
+  max-height: 90px;
+}
+
+.my-navbar .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
+}
+
+.my-navbar .nav-link:hover,
+.my-navbar .nav-link:focus {
+  color: #ffc107 !important;   
+}
